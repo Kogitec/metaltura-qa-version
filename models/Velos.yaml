@@ -1,0 +1,8 @@
+name: Velos
+instanceOf: Core:Model
+version: latest
+elements:
+  - name: Velo
+    instanceOf: Core:Class
+    extends:
+      - Core:RootElement
