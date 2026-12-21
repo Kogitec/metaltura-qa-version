@@ -6,3 +6,7 @@ elements:
     instanceOf: Core:Class
     extends:
       - Core:RootElement
+  - name: Trottinette
+    instanceOf: Core:Class
+    extends:
+      - Core:RootElement
