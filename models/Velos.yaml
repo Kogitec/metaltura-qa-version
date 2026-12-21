@@ -10,3 +10,7 @@ elements:
     instanceOf: Core:Class
     extends:
       - Core:RootElement
+  - name: Casque
+    instanceOf: Core:Class
+    extends:
+      - Core:RootElement
